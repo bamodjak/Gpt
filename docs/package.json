@@ -1,0 +1,18 @@
+{
+  "name": "@city-doctors/docs",
+  "version": "1.0.0",
+  "description": "City Doctors Platform Documentation",
+  "scripts": {
+    "dev": "echo 'Documentation development server'",
+    "build": "echo 'Build documentation'",
+    "lint": "echo 'Lint documentation'",
+    "test": "echo 'Test documentation'",
+    "type-check": "echo 'Type check documentation'",
+    "clean": "echo 'Clean documentation build'"
+  },
+  "keywords": [
+    "documentation"
+  ],
+  "author": "City Doctors Team",
+  "license": "PROPRIETARY"
+}
