@@ -1,6 +1,12 @@
 import unittest
 from unittest.mock import patch, Mock
 import requests
+import sys
+from pathlib import Path
+
+# Add legacy directory to path for imports
+sys.path.insert(0, str(Path(__file__).parent))
+
 from generator import is_luhn_valid, validateVerhoeff, generate_code, validate_generated_code, validate_bin_online
 
 class TestGenerator(unittest.TestCase):
